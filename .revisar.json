@@ -1,0 +1,8 @@
+{
+  "ignorar": {
+    "raiz": [
+      { "ruta": "index.html", "motivo": "Vite toma index.html de la raiz del proyecto como punto de entrada" },
+      { "ruta": ".env.example", "motivo": "Vite lee el .env de la raiz (envDir); la plantilla va al lado del .env que se copia" }
+    ]
+  }
+}

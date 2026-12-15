@@ -83,7 +83,7 @@ npm run test     # Vitest
 
 ## Deploy with Docker and Coolify
 
-The `Dockerfile` builds the app with Node 20 and serves it with Nginx, including SPA fallback and security headers.
+The `Dockerfile` builds the app with Node 24 and serves it with Nginx, including SPA fallback and security headers.
 
 1. In Coolify choose the **Dockerfile** build pack and expose port `80`.
 2. Add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` as **Build Variables**.
@@ -182,7 +182,7 @@ npm run test     # Vitest
 
 ## Despliegue con Docker y Coolify
 
-El `Dockerfile` compila la app con Node 20 y la sirve con Nginx, con redirección a `index.html` para la SPA y cabeceras de seguridad.
+El `Dockerfile` compila la app con Node 24 y la sirve con Nginx, con redirección a `index.html` para la SPA y cabeceras de seguridad.
 
 1. En Coolify elegir el build pack **Dockerfile** y exponer el puerto `80`.
 2. Agregar `VITE_SUPABASE_URL` y `VITE_SUPABASE_ANON_KEY` como **Build Variables**.

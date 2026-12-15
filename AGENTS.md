@@ -4,7 +4,7 @@ Catálogo público y panel administrativo con roles para una tienda de ropa feme
 
 ## Comandos
 
-- Instalar: `npm ci --legacy-peer-deps` (Node 20 o superior).
+- Instalar: `npm ci --legacy-peer-deps` (Node 24, igual que la imagen de Docker).
 - Probar todo: `npm run lint && npm run test` (obligatorio antes de cada commit). `lint` revisa tipos con `tsc --noEmit` y `test` corre Vitest.
 - Compilar: `npm run build` (deja `dist/`).
 - Correr en local: `npx vite --port 3000 --host 127.0.0.1`. Necesita `.env` con las dos variables de Supabase.

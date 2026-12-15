@@ -41,7 +41,7 @@ Catálogo público y panel administrativo con roles para una tienda de ropa feme
 
 - `src/main.tsx` y `src/App.tsx`: montaje y rutas (sitio público en `/` y `/politicas/:slug`, panel en `/equipo/...`).
 - `src/components/publico/`: secciones de la landing (portada, colección, más vendidos, detalle en modal, nosotros, contacto, ubicación, WhatsApp).
-- `src/components/panel/`: layout del panel, `RutaProtegida` y aviso de sin permiso.
+- `src/components/panel/`: layout del panel, `RutaProtegida`, aviso de sin permiso y `producto/` (tallas, fotos y visibilidad del formulario de prenda).
 - `src/components/ui/`: botones, campos, modales, confirmación, toasts, paginación y skeletons.
 - `src/context/AuthContext.tsx`: sesión de Supabase y rol de la persona.
 - `src/hooks/`: `useProductos`, `useConfig`, `useRol` y `useScrollReveal`.

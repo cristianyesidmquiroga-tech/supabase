@@ -51,4 +51,4 @@ Catálogo público y panel administrativo con roles para una tienda de ropa feme
 - `src/test/`: pruebas de Vitest.
 - `src/types/index.ts`: tipos de tablas, roles y acciones de permiso.
 - `public/`: `robots.txt` y `llms.txt`.
-- `docker/`: `Dockerfile` (compila con Node y sirve con Nginx), `docker-compose.yml` con límites de memoria y CPU, y `nginx.conf` con la SPA y las cabeceras de seguridad.
+- `docker/`: `Dockerfile` (compila con Node y sirve con Nginx) con su `Dockerfile.dockerignore`, `docker-compose.yml` con límites de memoria y CPU, y `nginx.conf` con la SPA y las cabeceras de seguridad.
